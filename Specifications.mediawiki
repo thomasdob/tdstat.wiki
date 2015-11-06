@@ -1,6 +1,3 @@
-==My motivation behind this project==
-
-==Specifications==
 * Potential range: 0 – 4.8V
 * Current ranges: 1 µA, 10 µA, 100 µA, 1 mA
 * Maximum current: ±2 mA
