@@ -2,4 +2,4 @@ The potentiostat is an important tool in electrochemical research. It is typical
 
 Its basic functionality is illustrated in the figure below.
 
-[[https://github.com/thomasdob/tdstat/blob/master/docs/basic_drawing.svg]]
+[[https://github.com/thomasdob/tdstat/blob/master/docs/basic_potentiostat_diagram.png]]
