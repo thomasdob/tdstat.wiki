@@ -1,1 +1,1 @@
-On this page, you will find all the necessary information to build your own USB-controlled potentiostat/galvanostat based on the files in the repository.
+This repository contains all the necessary information to construct your own USB-controlled potentiostat/galvanostat. This device can be used to apply controlled potentials while measuring the current, or to apply controlled currents while measuring the potential. All this is done in three-electrode mode, which guarantees that potentials are measured against an accurate reference potential.
