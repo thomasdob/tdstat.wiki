@@ -1,4 +1,4 @@
-The potentiostat is an important tool in electrochemical research. It is typically used in a three-electrode setup, consisting of a working electrode (WE), reference electrode (RE) and counter electrode (CE). The device allows control over the potential between the WE and RE, and it achieves this by sinking or sourcing current between the WE and CE. It draws essentially no current from the RE. The amount of applied current between WE and CE is determined by a feedback loop which compares the desired potential with the measured potential.
+The potentiostat is an important tool in electrochemical research. It is typically used in a three-electrode setup, consisting of a working electrode (WE), reference electrode (RE) and counter electrode (CE). The device allows control over the potential between the WE and RE, and it achieves this by sinking or sourcing current between the WE and CE. It draws essentially no current from the RE. The amount of current between WE and CE is determined by a feedback loop which compares the desired potential with the measured potential.
 
 Its basic functionality is illustrated in the figure below.
 
