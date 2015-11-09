@@ -4,7 +4,7 @@
 * Maximum current: ±2 mA
 * Current resolution: max. 18 bit
 * Typical noise level: 1 nA
-* Reference electrode input current: \< 100 pA
+* Reference electrode input current: &lt; 100 pA
 * Modes: potentiostatic, galvanostatic
 * Cell connections: working electrode, counter electrode, reference electrode
 * Power supply and data interface: USB
