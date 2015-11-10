@@ -1,1 +1,1 @@
-[[https://github.com/thomasdob/tdstat/blob/master/docs/circuit_part1.png]]
+[[https://github.com/thomasdob/tdstat/blob/master/docs/schematic_part1.png]]
