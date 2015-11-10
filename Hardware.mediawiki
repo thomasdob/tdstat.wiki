@@ -1,1 +1,4 @@
+==Voltage reference==
+
+
 [[https://github.com/thomasdob/tdstat/blob/master/docs/schematic_part1.png]]
