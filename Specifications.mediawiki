@@ -1,3 +1,4 @@
+===Test===
 * Applied potential: 0 – 4.8V
 * Applied potential resolution: 16 bit (smallest step: 73 µV)
 * Current ranges: 1 µA, 10 µA, 100 µA, 1 mA
