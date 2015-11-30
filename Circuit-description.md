@@ -17,6 +17,7 @@ In potentiostatic mode, K2 is not energized, and the control amplifier receives 
 
 #### Transimpedance amplifier (galvanostatic feedback)
 
+
 ![Transimpedance amplifier (galvanostatic feedback)](https://github.com/thomasdob/tdstat/blob/master/docs/schematic_part3.png)
 
 #### Microcontroller, DAC, and ADC
