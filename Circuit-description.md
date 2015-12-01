@@ -14,7 +14,6 @@ Between WE and CE, the potential is measured and used for potentiostatic feedbac
 In potentiostatic mode, K2 is not energized, and the control amplifier receives feedback from the potentiostatic feedback signal. To prevent oscillation and ensure stability, the bandwidth of the control amplifier is limited by R21 and C7 (rejecting any frequencies above approx. 200 Hz), and the output is loaded by a snubber network consisting of R9 and C8. The control amplifier drives the working electrode to get the feedback signal equal to the DAC voltage applied to its non-inverting input, allowing control over the applied potential between WE and RE by setting the apppropriate DAC voltage:
 
 U<sub>WE</sub> - U<sub>RE</sub> = 2×V<sub>DAC</sub>
-
 ![Control amplifier and potentiostatic feedback path](https://github.com/thomasdob/tdstat/blob/master/docs/schematic_part2.png)
 
 #### Transimpedance amplifier (galvanostatic feedback)
