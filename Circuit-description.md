@@ -16,7 +16,7 @@ In potentiostatic mode, K2 is not energized, and the control amplifier receives 
 ![Control amplifier and potentiostatic feedback path](https://github.com/thomasdob/tdstat/blob/master/docs/schematic_part2.png)
 
 #### Transimpedance amplifier (galvanostatic feedback)
-
+U2B converts the current though the counter electrode into a proportional voltage on its output. This is achieved in a transimpedance amplifier configuration, where one of four possible precision resistors R22-R25 can be selected by relays K3-K6 in order to switch current ranges. To convert positive and negative currents into a single-ended feedback voltage, the non-inverting input of U2B is connected to <code>V_REF_240mV</code>, so that zero current corresponds to a 240mV output. A positive current I (into the CE) *decreases* this voltage by I*R (where R is the selected ranging resistor), while a negative current *increases* it. This means that the signal cannot be directly used for negative feedback into the inverting input of the control amplifier, as 
 
 ![Transimpedance amplifier (galvanostatic feedback)](https://github.com/thomasdob/tdstat/blob/master/docs/schematic_part3.png)
 
