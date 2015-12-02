@@ -24,5 +24,10 @@ I = (V<sub>DAC</sub> - 240 mV)/R<sub>sense</sub>
 ![Transimpedance amplifier (galvanostatic feedback)](https://github.com/thomasdob/tdstat/blob/master/docs/schematic_part3.png)
 
 #### Microcontroller, DAC, and ADC
+Digital interfacing is handled by U7, a Microchip PIC16F1459 microcontroller (programmed with the firmware that can be found [here](https://github.com/thomasdob/tdstat/blob/master/firmware/)). It communicates with the DAC and ADC via the I<sup>2</sup>C protocol, and with the host computer via the USB bus. It also has a number of digital outputs which drive the cell switching, mode switching, and current ranging relays.
+
+U6 is a MAX5217 digital-to-analog converter with 16-bit resolution. Because its reference input is tied to the 2.4V reference voltage, its full range spans 0 to 2.4V. This full range is only used in potentiostatic mode; in galvanostatic mode, the output voltage should not swing wider than 150 mV from the 240 mV reference (i.e. a range of 90 mV to 390 mV); if higher currents are necessary, a higher current range should be selected.
+
+U8 is a MCP3422 analog-to-digital converter.
 
 ![Microcontroller, DAC, and ADC](https://github.com/thomasdob/tdstat/blob/master/docs/schematic_part4.png)
